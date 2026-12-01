@@ -1,0 +1,19 @@
+==========================================
+      BOM QUOTE & PROJECT STATUS          
+==========================================
+Date: 2026-12-01
+
+--- COST SUMMARY ---
+Hardware BOM Cost : Rs. 203,700.00
+Overhead (10%)     : Rs. 20,370.00
+Total Cost        : Rs. 224,070.00
+Final Quote (20% margin): Rs. 280,087.50
+Expected Profit   : Rs. 56,017.50
+Bottleneck Part   : PLC Controller Module (28 days - Siemens)
+
+--- MILESTONE TRACKER ---
+T1 | Technical RFQ Review (Pre-Sales) | Due: 2026-11-26 -> Done
+T2 | Vendor Quote and BOM Lock (Procurement) | Due: 2026-11-29 -> DELAYED (2 days late)
+T3 | Margin Approval and Proposal (Sales Lead) | Due: 2026-12-03 -> DUE SOON (2 days left)
+T4 | Send Final Quote to Client (PM) | Due: 2026-12-10 -> On Track (9 days left)
+T5 | Start Material Procurement (Operations) | Due: 2026-12-20 -> On Track (19 days left)

@@ -1,0 +1,7 @@
+part_id,name,unit_price,qty,lead_days,vendor
+P01,Pressure Sensor 4-20mA,4200,12,14,Honeywell
+P02,24V DC Power Supply,2800,6,7,Mean Well
+P03,PLC Controller Module,18500,4,28,Siemens
+P04,IP65 Control Panel Box,6500,4,10,Rittal
+P05,RS485 Shielded Cable 50m,3100,8,5,Lapp
+P06,Terminal and Surge Kit,1950,6,6,Phoenix

@@ -1,0 +1,6 @@
+id,task,owner,due_date,status
+T1,Technical RFQ Review,Pre-Sales,2026-11-26,Done
+T2,Vendor Quote and BOM Lock,Procurement,2026-11-29,In Progress
+T3,Margin Approval and Proposal,Sales Lead,2026-12-03,In Progress
+T4,Send Final Quote to Client,PM,2026-12-10,Pending
+T5,Start Material Procurement,Operations,2026-12-20,Pending
